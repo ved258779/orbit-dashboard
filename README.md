@@ -1,6 +1,6 @@
 # 📊 E-Commerce Analytics Dashboard
 
-An interactive analytics dashboard built with Next.js and shadcn/ui, designed to visualize e-commerce performance metrics such as sales, revenue, and customer trends.
+An interactive analytics dashboard to visualize e-commerce performance metrics such as sales, revenue, and customer trends.
 
 ## 🛠️ Tech Stack
 
