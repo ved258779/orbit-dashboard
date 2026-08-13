@@ -4,37 +4,27 @@ An interactive analytics dashboard built with Next.js and shadcn/ui, designed to
 
 ## 🛠️ Tech Stack
 
-- **Framework:** Next.js 16 (React 19, TypeScript)
-- **Styling:** Tailwind CSS v4
-- **UI Components:** shadcn/ui, Base UI, lucide-react icons
-- **Package Manager:** pnpm
+- **Framework:** Python, SQL
 
 ## ✨ Features
 
 - Interactive analytics dashboard UI
-- Component-based architecture using shadcn/ui
-- Fully typed with TypeScript
 - Responsive, modern design system
 
 ## 📂 Project Structure
 
 ```
 .
-├── app/                # Next.js app directory (pages, layouts, globals.css)
-├── components/         # Reusable UI components (shadcn/ui based)
-├── lib/                # Utility functions
-├── hooks/               # Custom React hooks
+├── app/
+├── components/         
+├── lib/                
+├── hooks/
 ├── next.config.mjs
 ├── tsconfig.json
 └── package.json
 ```
 
 ## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js 18+
-- [pnpm](https://pnpm.io/installation)
 
 ### Installation
 
